@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Aman Sharma</title>
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✨</text></svg>">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-content">
+            <div class="logo">AS.</div>
+            <ul class="nav-links">
+                <li><a href="#landing" class="active">Home</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#achievements">Achievements</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section id="landing" class="section hero glass-section reveal">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <h2 class="subtitle">Hello, I'm</h2>
+                    <h1 class="title">Aman Sharma</h1>
+                    <h3 class="gradient-text">Software Engineer & AI Enthusiast</h3>
+                    <p>Welcome to my digital portfolio. I am a B.Tech Computer Science student passionate about building
+                        high-performance applications, exploring Machine Learning and Natural Language Processing, and
+                        working in the field of Cybersecurity. I enjoy solving complex real-world problems and
+                        continuously learning new technologies to strengthen my skills.</p>
+                    <div class="hero-btns">
+                        <a href="https://github.com/sharma4321-collab" target="_blank" class="btn primary-btn"><i
+                                class="fa-brands fa-github"></i> GitHub</a>
+                        <a href="https://www.linkedin.com/in/aman-sharma" target="_blank" class="btn secondary-btn"><i
+                                class="fa-brands fa-linkedin"></i> LinkedIn</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="aman_profile.jpeg" alt="Aman Sharma" class="profile-pic"
+                        onerror="this.src='https://via.placeholder.com/400x400/1a1a1a/6366f1?text=Photo+Missing'">
+                </div>
+            </div>
+        </section>
+
+        <!-- 2) Skills -->
+        <section id="skills" class="section reveal">
+            <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
+            <div class="skills-grid">
+                <div class="skill-card glass-card">
+                    <i class="fa-solid fa-code"></i>
+                    <h3>Languages</h3>
+                    <p>C++, C, Java, Python, JavaScript</p>
+                </div>
+                <div class="skill-card glass-card">
+                    <i class="fa-solid fa-cubes"></i>
+                    <h3>Frameworks</h3>
+                    <p>MongoDB, Node.js, Express.js, React, OpenCV, Flask</p>
+                </div>
+                <div class="skill-card glass-card">
+                    <i class="fa-solid fa-screwdriver-wrench"></i>
+                    <h3>Tools & Platforms</h3>
+                    <p>MySQL, Jupyter Notebook, NLTK, Git, GitHub</p>
+                </div>
+                <div class="skill-card glass-card">
+                    <i class="fa-solid fa-handshake"></i>
+                    <h3>Soft Skills</h3>
+                    <p>Strategic Planning, Conflict Management, Leadership, Presentation</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3) Training -->
+        <section id="experience" class="section reveal">
+            <h2 class="section-title">Training & <span class="gradient-text">Experience</span></h2>
+            <div class="timeline">
+                <div class="timeline-item glass-card">
+                    <div class="timeline-dot"></div>
+                    <span class="date">Jun 2025 - Aug 2025</span>
+                    <h3>Algo-Tutor NLP Training</h3>
+                    <h4>Data Science / NLP</h4>
+                    <p>Developed strong knowledge of NLP algorithms, text preprocessing, vectors (TF-IDF, Word2Vec), and
+                        exploratory text analysis. Built a full NLP model and Web Page for Amazon customer sentiment
+                        analysis.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4) Projects -->
+        <section id="projects" class="section reveal">
+            <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+            <div class="projects-grid">
+                <div class="project-card glass-card">
+                    <div class="project-info">
+                        <h3>Amazon Reviews Sentiment Analyzer</h3>
+                        <p>Developed an NLP sentiment analysis system classifying reviews using TF-IDF. Compared
+                            Decision Tree, XGBClassifier, and Random Forest (94.2% accuracy). Built a Flask UI for
+                            real-time predictions and bulk Excel uploads.</p>
+                        <div class="tags">
+                            <span>Python</span><span>NLTK</span><span>Flask</span><span>Scikit-learn</span></div>
+                    </div>
+                </div>
+                <div class="project-card glass-card">
+                    <div class="project-info">
+                        <h3>Smart Emergency Vehicle Clearance System</h3>
+                        <p>Built a real-time tracking system via dual YOLOv8 models achieving 92%+ detection accuracy.
+                            Integrated dynamic lane region ROI tracking to clear lanes automatically in real-time video
+                            streams.</p>
+                        <div class="tags"><span>Python</span><span>OpenCV</span><span>YOLOv8</span><span>React</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6) Certification/Certificates -->
+        <section id="certifications" class="section reveal">
+            <h2 class="section-title">Licenses & <span class="gradient-text">Certifications</span></h2>
+            <div class="cert-grid">
+                <div class="cert-card glass-card">
+                    <i class="fa-solid fa-robot cert-icon"></i>
+                    <h3>Powered AI NLP</h3>
+                    <p>Algo-Tutor | Aug 2025</p>
+                </div>
+                <div class="cert-card glass-card">
+                    <i class="fa-solid fa-network-wired cert-icon"></i>
+                    <h3>The Bits and Bytes of Computer Networking</h3>
+                    <p>Google / Coursera | Sep 2024</p>
+                </div>
+                <div class="cert-card glass-card">
+                    <i class="fa-solid fa-microchip cert-icon"></i>
+                    <h3>Intro To Hardware And Operating System</h3>
+                    <p>Coursera | Sep 2024</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7) Achievements -->
+        <section id="achievements" class="section reveal">
+            <h2 class="section-title">Key <span class="gradient-text">Achievements</span></h2>
+            <ul class="achievement-list glass-card">
+                <li><i class="fa-solid fa-file-contract"></i> <strong>Published Research Paper (IJSREM):</strong> Scored
+                    8.448 Impact Factor for "Micro-Kernel vs Monolithic Kernel" (Sep 2024)</li>
+                <li><i class="fa-solid fa-trophy"></i> <strong>Top 10 Finisher:</strong> Capture The Flag (RCSCTF24)
+                    Cyber Security Hackathon (Jan 2024)</li>
+            </ul>
+        </section>
+
+        <!-- 9) Education -->
+        <section id="education" class="section reveal">
+            <h2 class="section-title">My <span class="gradient-text">Education</span></h2>
+            <div class="timeline">
+                <div class="timeline-item glass-card">
+                    <div class="timeline-dot"></div>
+                    <span class="date">Aug 2023 - Present</span>
+                    <h3>Bachelor of Technology - Computer Science and Engineering</h3>
+                    <h4>Lovely Professional University, Phagwara, Punjab</h4>
+                    <p>CGPA: 6.5</p>
+                </div>
+                <div class="timeline-item glass-card">
+                    <div class="timeline-dot"></div>
+                    <span class="date">Aug 2020 - Mar 2022</span>
+                    <h3>Intermediate</h3>
+                    <h4>GSSS SCHOOL LAKHANMAJRA</h4>
+                    <p>Percentage: 82%</p>
+                </div>
+                <div class="timeline-item glass-card">
+                    <div class="timeline-dot"></div>
+                    <span class="date">Apr 2019 - Mar 2020</span>
+                    <h3>Matriculation</h3>
+                    <h4>GSSS SCHOOL LAKHANMAJRA</h4>
+                    <p>Percentage: 85%</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 10) Contact -->
+        <section id="contact" class="section reveal">
+            <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+            <div class="cards-grid">
+                <div class="glass-card" style="text-align: center;">
+                    <i class="fa-solid fa-envelope cert-icon"></i>
+                    <h3>Email</h3>
+                    <p><a href="mailto:gabbarsharma4321@gmail.com"
+                            style="color:var(--text-muted); text-decoration:none;">gabbarsharma4321@gmail.com</a></p>
+                </div>
+                <div class="glass-card" style="text-align: center;">
+                    <i class="fa-solid fa-phone cert-icon"></i>
+                    <h3>Mobile</h3>
+                    <p><a href="tel:+919138469875" style="color:var(--text-muted); text-decoration:none;">+91 91384
+                            69875</a></p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="glass-section">
+        <p>&copy; 2026 Aman Sharma. Built with modern web technologies.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
